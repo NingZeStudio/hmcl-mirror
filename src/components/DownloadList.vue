@@ -6,10 +6,10 @@ const { releases, loading, error, retry } = useHMCLStatus()
 </script>
 
 <template>
-  <section id="download" class="py-14 sm:py-20">
+  <section id="download" aria-labelledby="download-heading" class="py-14 sm:py-20">
     <div class="max-w-2xl mx-auto px-4 sm:px-6">
       <div class="text-center mb-10">
-        <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">下载 Hello Minecraft! Launcher</h2>
+        <h2 id="download-heading" class="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">下载 Hello Minecraft! Launcher</h2>
         <p class="text-gray-500">选择适合你平台的版本开始 Minecraft 之旅</p>
       </div>
 

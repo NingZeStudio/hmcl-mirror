@@ -9,7 +9,7 @@ function closeMenu() {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
+  <header aria-label="网站头部" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="text-lg font-bold text-gray-900 hover:text-[#477a32] transition-colors tracking-tight">
         Hello Minecraft! Launcher

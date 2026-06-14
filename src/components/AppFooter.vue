@@ -2,7 +2,7 @@
 </script>
 
 <template>
-  <footer id="about" class="border-t border-gray-200 bg-white py-10">
+  <footer id="about" aria-label="网站信息" class="border-t border-gray-200 bg-white py-10">
     <div class="max-w-4xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-400">
         <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-5">
